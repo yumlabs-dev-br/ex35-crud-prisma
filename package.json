@@ -1,0 +1,9 @@
+{
+  "name": "ex35-crud-prisma",
+  "version": "1.0.0",
+  "description": "Exercício 35 — CRUD com Prisma",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.18.2", "@prisma/client": "^5.10.0" },
+  "devDependencies": { "prisma": "^5.10.0" }
+}
